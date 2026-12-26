@@ -1,0 +1,6 @@
+{
+  "workbench_env": "local_demo",
+  "default_model_tier": "mid_tier_cloud",
+  "max_retry_rounds": 2,
+  "enforce_secret_scan": true
+}
